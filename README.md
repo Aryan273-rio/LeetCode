@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1092-shortest-common-supersequence](https://github.com/Aryan273-rio/LeetCode/tree/main/1092-shortest-common-supersequence/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aryan273-rio/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -42,4 +43,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0101-symmetric-tree](https://github.com/Aryan273-rio/LeetCode/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/Aryan273-rio/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aryan273-rio/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aryan273-rio/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
